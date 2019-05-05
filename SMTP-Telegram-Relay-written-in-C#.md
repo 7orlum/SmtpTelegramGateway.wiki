@@ -14,4 +14,4 @@ Specify your telegram bot token and chatID in `SmtpTelegramRelay.exe.config`
 `SmtpTelegramRelay.exe install` installs SMTP Telegram Relay as a service. Don't forgive to start the service manually after installation.  
 `SmtpTelegramRelay.exe uninstall` uninstalls the SMTP Telegram Relay service.  
   
-To send a test e-mail through the relay use SMTP server address localhost, port 25, no authentifiacation or basic authentification with fake user name and password.
+To send a test e-mail through the relay use localhost as SMTP server address, port 25, no authentifiacation or basic authentification with fake user name and password.
