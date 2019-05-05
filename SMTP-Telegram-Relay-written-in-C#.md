@@ -15,4 +15,4 @@ Start SMTP Telegram Relay as a service or as a standalone application:
 * `SmtpTelegramRelay.exe install` installs SMTP Telegram Relay as a service. Don't forgive to manually start the service after installation.  
 * `SmtpTelegramRelay.exe uninstall` uninstalls the SMTP Telegram Relay service.  
   
-Send a test e-mail through your SMTP Telegram Relay. Use `localhost` as SMTP server address, port `25`, no authentifiacation or basic authentification with fake user name and password.
+Send a test email through your SMTP Telegram Relay. Use `localhost` as an SMTP server address, `25` as a port and no authentifiacation or basic authentification method with fake username and password.
