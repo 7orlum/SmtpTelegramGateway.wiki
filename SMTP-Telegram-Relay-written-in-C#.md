@@ -10,8 +10,9 @@ Specify your telegram bot token and chatID in `SmtpTelegramRelay.exe.config`
   <smtpSettings port="25" />
 ```
   
-`SmtpTelegramRelay.exe` without parameters runs SMTP Telegram Relay as a standalone application.  
-`SmtpTelegramRelay.exe install` installs SMTP Telegram Relay as a service. Don't forgive to start the service manually after installation.  
-`SmtpTelegramRelay.exe uninstall` uninstalls the SMTP Telegram Relay service.  
+Start SMTP Telegram Relay as a service or as a standalone application:
+* `SmtpTelegramRelay.exe` without parameters runs SMTP Telegram Relay as a standalone application.  
+* `SmtpTelegramRelay.exe install` installs SMTP Telegram Relay as a service. Don't forgive to manually start the service after installation.  
+* `SmtpTelegramRelay.exe uninstall` uninstalls the SMTP Telegram Relay service.  
   
-To send a test e-mail through the relay use localhost as SMTP server address, port 25, no authentifiacation or basic authentification with fake user name and password.
+Send a test e-mail through your SMTP Telegram Relay. Use `localhost` as SMTP server address, port `25`, no authentifiacation or basic authentification with fake user name and password.
