@@ -4,6 +4,6 @@ SmtpTelegramRelay is an SMTP server retranslating all recieved e-mails to the sp
 
 # How can it be used?
 
-`SmtpTelegramRelay.exe` without parameters runs it as standalone application.
-`SmtpTelegramRelay.exe install` installs it as service.
-`SmtpTelegramRelay.exe uninstall` uninstalls service.
+`SmtpTelegramRelay.exe` without parameters runs it as standalone application.  
+`SmtpTelegramRelay.exe install` installs it as service.  
+`SmtpTelegramRelay.exe uninstall` uninstalls service.  
