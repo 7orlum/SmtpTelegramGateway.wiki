@@ -1,6 +1,6 @@
 # What is SmtpTelegramRelay?
 
-SmtpTelegramRelay is an SMTP server retranslating all recieved e-mails to the specified telegram bot subscriber. Works as a windows service or a standalone application. Written entirely in C# it takes full advantage of the .NET TPL.
+SmtpTelegramRelay is an SMTP server that relays all received emails to the specified telegram bot subscriber. Works as a windows service or standalone application. Completely written in C#.
 
 # How can it be used?
 
